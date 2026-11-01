@@ -1,5 +1,26 @@
 # Changelog
 
+## [3.0.0] — 2026-10-30
+
+Requires Isekai API 3.0.0. World generation and atmosphere colors are unchanged;
+the world is now selected as a world type instead of overriding vanilla.
+
+### Changed
+- The overworld is no longer replaced through `data/minecraft/**`. The pack
+  defines `ocean_world:tropical` (world preset, noise settings, dimension type,
+  worldshape) and adds it to the `minecraft:normal` world preset tag, so
+  `Tropical` appears in the world type list.
+- The worldshape moved from the inline `apply_worldshape` biome modifier to
+  `data/ocean_world/isekai/worldshape/tropical.json`, referenced by
+  `isekai_api:apply_worldshape_ref`.
+- Worlds made by an earlier version keep their explored chunks, but unvisited
+  areas now generate vanilla terrain, so the boundary is a visible seam. Play an
+  old save on the version that created it.
+
+### Removed
+- `data/minecraft/worldgen/noise_settings/overworld.json`
+- `data/minecraft/worldgen/world_preset/normal.json`
+
 ## [1.1.0] — 2026-08-05
 
 Requires Isekai API 2.x. No world-generation change: `noise_settings` is

@@ -1,13 +1,13 @@
 # Tropical World
 
-Tropical World replaces the overworld with a sunlit tropical sea, coral reefs, and scattered islands. It is built on Isekai API.
+Tropical World adds a **Tropical** world type: a sunlit tropical sea, coral reefs, and scattered islands. It is built on Isekai API.
 
 ## Requirements
 
 - Minecraft 1.21.1 with NeoForge.
-- Isekai API 2.0.0 or newer, below 3.0.0, as required by the loader metadata.
+- Isekai API 3.0.0 or newer, below 4.0.0, as required by the loader metadata.
 
-Create a new world after installing the JARs. Tropical World replaces overworld terrain generation and cannot be combined with another mod that also replaces the overworld generator.
+Select **Tropical World** as the world type when creating a new world. Vanilla terrain is not overwritten, so the JAR can stay installed for other worlds. Worlds made by an earlier version keep the chunks you already explored, but anything not yet generated comes out as vanilla terrain, so the boundary is a visible seam — an older save is best played on the version that created it.
 
 ## Build
 

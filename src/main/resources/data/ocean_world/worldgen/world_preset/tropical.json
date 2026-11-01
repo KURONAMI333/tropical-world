@@ -1,7 +1,7 @@
 {
   "dimensions": {
     "minecraft:overworld": {
-      "type": "minecraft:overworld",
+      "type": "ocean_world:tropical",
       "generator": {
         "type": "minecraft:noise",
         "biome_source": {
@@ -69,7 +69,7 @@
             }
           ]
         },
-        "settings": "minecraft:overworld"
+        "settings": "ocean_world:tropical"
       }
     },
     "minecraft:the_end": {
