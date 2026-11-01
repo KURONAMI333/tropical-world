@@ -1,6 +1,6 @@
 # Tropical World
 
-Tropical World adds a **Tropical** world type: a sunlit tropical sea, coral reefs, and scattered islands. It is built on Isekai API.
+Tropical World adds a **Tropical** world type: a sunlit tropical sea, coral reefs, and scattered islands. Palms and broadleaf trees cover the islands, and shipwrecks, ocean ruins and buried treasure lie in the water and along the shores. It is built on Isekai API.
 
 ## Requirements
 

@@ -2,17 +2,34 @@
 
 ## [3.0.0] — 2026-10-30
 
-Requires Isekai API 3.0.0. World generation and atmosphere colors are unchanged;
-the world is now selected as a world type instead of overriding vanilla.
+Requires Isekai API 3.0.0. The terrain shape and atmosphere colors are unchanged;
+vegetation and structures changed, and the world is now selected as a world type
+instead of overriding vanilla.
 
 ### Changed
-- The overworld is no longer replaced through `data/minecraft/**`. The pack
+- The overworld is no longer replaced through `data/minecraft/**` (only structure
+  biome tags are added there). The pack
   defines `ocean_world:tropical` (world preset, noise settings, dimension type,
   worldshape) and adds it to the `minecraft:normal` world preset tag, so
   `Tropical` appears in the world type list.
 - The worldshape moved from the inline `apply_worldshape` biome modifier to
   `data/ocean_world/isekai/worldshape/tropical.json`, referenced by
   `isekai_api:apply_worldshape_ref`.
+- The worldshape now applies to `ocean_world:tropical_island` as well as
+  `minecraft:warm_ocean`, instead of to `minecraft:lukewarm_ocean`, which the
+  world preset never generates.
+- Structure placement is gated by `isekai_api:solid_floor` with `min_clearance`
+  0 instead of an always-true Y range. Shipwrecks and warm ocean ruins also
+  require water at the placement column, so they no longer appear on dry island
+  ground. Strongholds are exempt (`isekai_api:always`), so the End stays
+  reachable.
+- The islands now carry the broadleaf, flowering, palm and umbrella trees, which
+  existed but were referenced by no biome. Each of those features plants only
+  above the waterline.
+- `shipwreck`, `shipwreck_beached`, `ocean_ruin_warm` and `buried_treasure` list
+  `ocean_world:tropical_island` in their `minecraft:has_structure/*` biome tags,
+  so their contents also appear in the island biome's water and on its shores,
+  and the treasure maps found in shipwrecks point at real buried treasure again.
 - Worlds made by an earlier version keep their explored chunks, but unvisited
   areas now generate vanilla terrain, so the boundary is a visible seam. Play an
   old save on the version that created it.
