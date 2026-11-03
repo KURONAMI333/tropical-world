@@ -14,7 +14,7 @@
       "type": "minecraft:matching_blocks",
       "blocks": "minecraft:air"
     },
-    "radius": 5,
+    "radius": 4,
     "half_height": 1
   }
 }

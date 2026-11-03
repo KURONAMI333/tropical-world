@@ -10,6 +10,12 @@
         "type": "minecraft:constant",
         "value": -2
       }
+    },
+    {
+      "type": "isekai_api:slope_filter",
+      "max_slope": 0.5,
+      "sample_radius": 4,
+      "heightmap": "WORLD_SURFACE_WG"
     }
   ]
 }

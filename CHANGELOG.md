@@ -27,8 +27,8 @@ instead of overriding vanilla.
   existed but were referenced by no biome. Each of those features plants only
   above the waterline.
 - Palms grow in groves: a noise field decides where palms are dense, sparse or
-  absent, instead of a fixed scatter near each chunk corner. The default palm is
-  slightly taller and leans further, with a wider crown.
+  absent, instead of a fixed scatter near each chunk corner. The default palm
+  leans further and curves more, with a wider crown.
 - Oases are assembled at generation time from a pool, palms along the water and
   sugar cane, so each one has a different shape. Their palms are real trees: the
   leaves are not persistent and decay when the trunk is cut. Oases are also more

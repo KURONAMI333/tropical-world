@@ -23,7 +23,7 @@
     },
     {
       "type": "isekai_api:fluid_edge",
-      "fluid": "minecraft:water",
+      "fluid": "#minecraft:water",
       "max_distance": 2,
       "mode": "near"
     },
