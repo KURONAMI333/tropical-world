@@ -5,27 +5,11 @@
       "type": "isekai_api:scatter",
       "count": {
         "type": "minecraft:uniform",
-        "min_inclusive": 3,
-        "max_inclusive": 5
+        "min_inclusive": 10,
+        "max_inclusive": 14
       },
-      "radius": 6,
+      "radius": 12,
       "min_spacing": 4
-    },
-    {
-      "type": "isekai_api:surface_relative",
-      "anchor": {
-        "type": "isekai_api:world_surface"
-      },
-      "offset": {
-        "type": "minecraft:constant",
-        "value": -1
-      }
-    },
-    {
-      "type": "isekai_api:fluid_edge",
-      "fluid": "#minecraft:water",
-      "max_distance": 4,
-      "mode": "near"
     },
     {
       "type": "minecraft:heightmap",

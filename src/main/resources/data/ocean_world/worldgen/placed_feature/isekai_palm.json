@@ -2,10 +2,10 @@
   "feature": "ocean_world:isekai_palm",
   "placement": [
     {
-      "type": "minecraft:noise_based_count",
-      "noise_to_count_ratio": 8,
-      "noise_factor": 64.0,
-      "noise_offset": 0.5
+      "type": "minecraft:noise_threshold_count",
+      "noise_level": 0.25,
+      "below_noise": 0,
+      "above_noise": 9
     },
     {
       "type": "minecraft:in_square"
@@ -26,12 +26,20 @@
           {
             "type": "minecraft:matching_block_tag",
             "tag": "minecraft:sand",
-            "offset": [0, -1, 0]
+            "offset": [
+              0,
+              -1,
+              0
+            ]
           },
           {
             "type": "minecraft:matching_block_tag",
             "tag": "minecraft:dirt",
-            "offset": [0, -1, 0]
+            "offset": [
+              0,
+              -1,
+              0
+            ]
           }
         ]
       }

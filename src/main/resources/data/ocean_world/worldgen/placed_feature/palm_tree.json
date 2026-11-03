@@ -2,8 +2,10 @@
   "feature": "ocean_world:palm_tree",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 2
+      "type": "minecraft:noise_threshold_count",
+      "noise_level": 0.25,
+      "below_noise": 0,
+      "above_noise": 4
     },
     {
       "type": "minecraft:in_square"
@@ -24,12 +26,20 @@
           {
             "type": "minecraft:matching_block_tag",
             "tag": "minecraft:sand",
-            "offset": [0, -1, 0]
+            "offset": [
+              0,
+              -1,
+              0
+            ]
           },
           {
             "type": "minecraft:matching_block_tag",
             "tag": "minecraft:dirt",
-            "offset": [0, -1, 0]
+            "offset": [
+              0,
+              -1,
+              0
+            ]
           }
         ]
       }

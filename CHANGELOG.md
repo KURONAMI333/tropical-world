@@ -28,7 +28,10 @@ instead of overriding vanilla.
   above the waterline.
 - Palms grow in groves: a noise field decides where palms are dense, sparse or
   absent, instead of a fixed scatter near each chunk corner. The default palm
-  leans further and curves more, with a wider crown.
+  leans further and curves more, with a wider crown. Palm groves and the
+  broadleaf, umbrella and flowering woods now cover separate stretches of the
+  island instead of mixing, and each oasis is ringed by palms while the other
+  trees keep 12 blocks clear of its pool.
 - Oases are assembled at generation time from a pool, palms along the water and
   sugar cane, so each one has a different shape. Their palms are real trees: the
   leaves are not persistent and decay when the trunk is cut. Oases are also more

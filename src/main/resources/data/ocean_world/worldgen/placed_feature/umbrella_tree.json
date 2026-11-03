@@ -2,11 +2,183 @@
   "feature": "ocean_world:umbrella_tree",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 2
+      "type": "minecraft:noise_threshold_count",
+      "noise_level": 0.25,
+      "below_noise": 5,
+      "above_noise": 0
     },
     {
       "type": "minecraft:in_square"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 63
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 65
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 67
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 69
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 71
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 73
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 75
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 77
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 79
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:fixed_y",
+        "y": 81
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": 0
+      }
+    },
+    {
+      "type": "isekai_api:fluid_edge",
+      "fluid": "#minecraft:water",
+      "max_distance": 12,
+      "mode": "far"
     },
     {
       "type": "minecraft:heightmap",
