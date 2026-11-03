@@ -32,7 +32,7 @@ instead of overriding vanilla.
 - Oases are assembled at generation time from a pool, palms along the water and
   sugar cane, so each one has a different shape. Their palms are real trees: the
   leaves are not persistent and decay when the trunk is cut. Oases are also more
-  common (`random_spread` spacing 10 / separation 5, was 44 / 18).
+  common (`random_spread` spacing 8 / separation 4, was 44 / 18).
 - `shipwreck`, `shipwreck_beached`, `ocean_ruin_warm` and `buried_treasure` list
   `ocean_world:tropical_island` in their `minecraft:has_structure/*` biome tags,
   so their contents also appear in the island biome's water and on its shores,
