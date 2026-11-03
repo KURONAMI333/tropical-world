@@ -29,9 +29,11 @@
       "min_height_for_leaves": 1,
       "lean_length": {
         "type": "minecraft:uniform",
-        "min_inclusive": 1,
-        "max_inclusive": 2
+        "min_inclusive": 2,
+        "max_inclusive": 3
       },
+      "slant_curve": 1.15,
+      "min_height": 5,
       "convert_ground": false,
       "tip_crown_only": true
     },
@@ -50,7 +52,7 @@
       "type": "isekai_api:fan",
       "radius": 0,
       "offset": 1,
-      "crown_radius": 2,
+      "crown_radius": 3,
       "hang": 1
     }
   }

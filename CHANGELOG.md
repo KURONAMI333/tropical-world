@@ -26,6 +26,13 @@ instead of overriding vanilla.
 - The islands now carry the broadleaf, flowering, palm and umbrella trees, which
   existed but were referenced by no biome. Each of those features plants only
   above the waterline.
+- Palms grow in groves: a noise field decides where palms are dense, sparse or
+  absent, instead of a fixed scatter near each chunk corner. The default palm is
+  slightly taller and leans further, with a wider crown.
+- Oases are assembled at generation time from a pool, palms along the water and
+  sugar cane, so each one has a different shape. Their palms are real trees: the
+  leaves are not persistent and decay when the trunk is cut. Oases are also more
+  common (`random_spread` spacing 10 / separation 5, was 44 / 18).
 - `shipwreck`, `shipwreck_beached`, `ocean_ruin_warm` and `buried_treasure` list
   `ocean_world:tropical_island` in their `minecraft:has_structure/*` biome tags,
   so their contents also appear in the island biome's water and on its shores,
@@ -37,6 +44,7 @@ instead of overriding vanilla.
 ### Removed
 - `data/minecraft/worldgen/noise_settings/overworld.json`
 - `data/minecraft/worldgen/world_preset/normal.json`
+- `data/ocean_world/structure/oasis.nbt` (the fixed oasis template)
 
 ## [1.1.0] — 2026-08-05
 

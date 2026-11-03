@@ -1,0 +1,15 @@
+{
+  "feature": "ocean_world:oasis_pad",
+  "placement": [
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:world_surface"
+      },
+      "offset": {
+        "type": "minecraft:constant",
+        "value": -2
+      }
+    }
+  ]
+}

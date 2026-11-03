@@ -2,10 +2,13 @@
   "feature": "ocean_world:isekai_palm",
   "placement": [
     {
-      "type": "isekai_api:scatter",
-      "count": 2,
-      "radius": 8,
-      "min_spacing": 5
+      "type": "minecraft:noise_based_count",
+      "noise_to_count_ratio": 8,
+      "noise_factor": 64.0,
+      "noise_offset": 0.5
+    },
+    {
+      "type": "minecraft:in_square"
     },
     {
       "type": "minecraft:heightmap",
