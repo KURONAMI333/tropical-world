@@ -23,15 +23,15 @@ instead of overriding vanilla.
   require water at the placement column, so they no longer appear on dry island
   ground. Strongholds are exempt (`isekai_api:always`), so the End stays
   reachable.
-- The islands now carry the broadleaf, flowering, palm and umbrella trees, which
-  existed but were referenced by no biome. Each of those features plants only
-  above the waterline.
-- Palms grow in groves: a noise field decides where palms are dense, sparse or
-  absent, instead of a fixed scatter near each chunk corner. The default palm
-  leans further and curves more, with a wider crown. Palm groves and the
-  broadleaf, umbrella and flowering woods now cover separate stretches of the
-  island instead of mixing, and each oasis is ringed by palms while the other
-  trees keep 12 blocks clear of its pool.
+- The islands are palm islands. The old palm, whose trunk ended in a flat
+  horizontal log under a block of leaves, is gone, and so are the broadleaf and
+  flowering trees. A few umbrella trees stand where the palms thin out. Every
+  tree plants only above the waterline.
+- Palms grow in groves: a noise field decides where palms are dense and where
+  only the odd palm stands, instead of a fixed scatter near each chunk corner.
+  The palm trunk curves more as it rises, and the crown is eight fronds that
+  arch up and droop at the tips. Each oasis is ringed by palms while the
+  umbrella trees keep 12 blocks clear of its pool.
 - Oases are assembled at generation time from a pool, palms along the water and
   sugar cane, so each one has a different shape. Their palms are real trees: the
   leaves are not persistent and decay when the trunk is cut. Oases are also more

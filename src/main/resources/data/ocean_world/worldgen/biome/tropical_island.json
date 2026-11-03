@@ -80,10 +80,7 @@
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
       "ocean_world:isekai_palm",
-      "ocean_world:palm_tree",
-      "ocean_world:broadleaf_tree",
-      "ocean_world:umbrella_tree",
-      "ocean_world:flowering_tree"
+      "ocean_world:umbrella_tree"
     ],
     [
       "minecraft:freeze_top_layer"
