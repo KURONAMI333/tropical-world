@@ -2,6 +2,8 @@
 
 Tropical World adds a **Tropical** world type: a sunlit tropical sea, coral reefs, and scattered islands. Palm groves cover the islands, and shipwrecks, ocean ruins and buried treasure lie in the water and along the shores. It is built on Isekai API.
 
+About 63% of the map is `minecraft:warm_ocean` and 37% is the island biome `ocean_world:tropical_island`. Palms (a curved trunk under eight drooping fronds) grow in groves set by a noise field, with a few umbrella trees where the palms thin out. Oases are `isekai_api:assembled` structures built at generation time from a pool, palms and sugar cane, so each has a different shape. Low reef shelves of stone, cobblestone and andesite lie flush with the water surface just offshore, in water up to 8 blocks deep. A pale haze starts about 80 blocks out and closes by 256.
+
 ## Requirements
 
 - Minecraft 1.21.1 with NeoForge.
