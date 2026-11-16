@@ -13,16 +13,15 @@
       "type": "minecraft:in_square"
     },
     {
-      "type": "isekai_api:fluid_relative",
-      "anchor": "fluid_top",
-      "offset": {
-        "type": "minecraft:constant",
-        "value": 0
-      }
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
     },
     {
-      "type": "minecraft:surface_water_depth_filter",
-      "max_water_depth": 8
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_fluids",
+        "fluids": "minecraft:water"
+      }
     },
     {
       "type": "minecraft:biome"

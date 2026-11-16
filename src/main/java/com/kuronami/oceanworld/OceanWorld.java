@@ -13,6 +13,7 @@ public final class OceanWorld {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public OceanWorld(IEventBus modBus) {
+        OceanWorldFeatures.register(modBus);
         LOGGER.info("Ocean World v{} loading", VERSION);
         LOGGER.info("Ocean World: Isekai API facade ready (query={}, remap={})",
                 Isekai.query().getClass().getSimpleName(),
