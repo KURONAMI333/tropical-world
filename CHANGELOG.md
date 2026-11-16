@@ -40,6 +40,12 @@ instead of overriding vanilla.
   `ocean_world:tropical_island` in their `minecraft:has_structure/*` biome tags,
   so their contents also appear in the island biome's water and on its shores,
   and the treasure maps found in shipwrecks point at real buried treasure again.
+- Distant water fades into the sky: a pale haze starts around 80 blocks out and
+  the horizon is gone by 256, so islands no longer sit visible across the whole
+  map.
+- The shallows around the islands carry low reef shelves. Patches of stone,
+  cobblestone and andesite lie flush with the water surface just offshore, in
+  water up to 8 blocks deep.
 - Worlds made by an earlier version keep their explored chunks, but unvisited
   areas now generate vanilla terrain, so the boundary is a visible seam. Play an
   old save on the version that created it.
