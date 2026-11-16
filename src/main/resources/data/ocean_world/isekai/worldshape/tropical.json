@@ -48,5 +48,9 @@
     "water_fog_color": 940666,
     "fog_color": 12116720
   },
+  "client_atmosphere": {
+    "fog_near_distance": 80.0,
+    "fog_far_distance": 256.0
+  },
   "priority": 100
 }
