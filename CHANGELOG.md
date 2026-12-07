@@ -1,6 +1,6 @@
 # Changelog
 
-## [3.0.0] — 2026-10-30
+## [3.0.0] — 2026-12-07
 
 Requires Isekai API 3.0.0. The terrain shape and atmosphere colors are unchanged;
 vegetation and structures changed, and the world is now selected as a world type
